@@ -8,5 +8,4 @@ ThresholdFilterer (VCL) is one of [Richèl Bilderbeek's tools](https://richelbil
 
 ## Links
 
-- [Source code](https://github.com/richelbilderbeek/ThresholdFiltererVcl)
 - [Richèl Bilderbeek's tools](https://richelbilderbeek.github.io/tools/)
